@@ -7,13 +7,13 @@ Welcome to the MatterControl wiki! MatterControl is going to be open source in m
 # Download:
 * [MatterControl Download](http://www.mattercontrol.com/#jumpMatterControlDownloads)
 
-=== Features:
+# Features:
 * [[Advanced Plating]]
 * [Automatic Print Leveling](http://www.mattercontrol.com/articles/mattercontrol-guide-to-automatic-print-leveling)
 * [[GCode Macros]]
 * [[SMS and Email Notifications]]
 * [[Text Creator]]
 
-=== Documentation
+# Documentation
 * [[Build Dependencies]]
 * [[Developing Plugins]]
