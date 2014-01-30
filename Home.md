@@ -15,5 +15,7 @@ Welcome to the MatterControl wiki! MatterControl is going to be open source in m
 * [[Text Creator]]
 
 # Documentation
+* [[Coding Standards]]
+* [[Usability Principles]]
 * [[Build Dependencies]]
 * [[Developing Plugins]]
