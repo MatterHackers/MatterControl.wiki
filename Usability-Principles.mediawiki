@@ -1,12 +1,23 @@
-When designing or improving UI in MatterControl these are the things we should think about.
-
-1. [[#Consistency]]
-1. Familiarity
-1. Recognition over Recall
-1. Error Prevention
-1. Feedback
-1. Recovery from Mistakes
-1. Simplicity
-1. Goal Oriented
+When designing or improving UI in MatterControl these are the things we should think about. These are also often describe holistically as, "don't make me think".
 
 == Consistency ==
+If a UI element behaves a certain way it should behave that way everywhere. If an icon is used to mean something it should have the same meaning anytime it is seen.
+== Familiarity ==
+Make sure we use elements the way people expect them to be used. If there is a standard on the web for the way a UI element works we should use it.
+== Recognition over Recall ==
+Make our UIs and behaviors easy to discover and have visible cues as to what can be done. We don't want a user to have to remember what command to type we want to show them what commands are possible.
+== Error Prevention ==
+Make it challenging to make errors. Check using input and data. Validate that we have consistent information whenever possible.
+== Feedback ==
+Let the user know what is happening especially when they cannot interact with the software. Here are some rules we should work to follow.
+* Always give feedback to a user action within 100 ms.
+* Always show a busy cursor if something will take longer than 400 ms.
+* Always run async and show progress if action will take longer than 1 s.
+* Always show time to completion estimate if action will take longer than 10 s.
+== Recovery from Mistakes ==
+Whenever possible offer undo or a similar method of recovery. Always make the user feel that their actions are reversible, that it is safe to explore the UI.
+== Simplicity ==
+Whenever possible make our UI clear and easy to use. Use the most common word when it will do rather than the most technically accurate. Make options visible only to those who want to see them. A quick guide is that we should strive to have about 3 options with a recommendation for success and no more than 7 options or configurations without some type of nesting or drilling in to discover more depth.
+== Goal Oriented ==
+Help the user achieve goals. Describe our UI in terms of what goal can be accomplished with any action.
+ 
