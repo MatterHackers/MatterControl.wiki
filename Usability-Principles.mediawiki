@@ -1,0 +1,12 @@
+When designing or improving UI in MatterControl these are the things we should think about.
+
+1. [[#Consistency]]
+1. Familiarity
+1. Recognition over Recall
+1. Error Prevention
+1. Feedback
+1. Recovery from Mistakes
+1. Simplicity
+1. Goal Oriented
+
+== Consistency ==
