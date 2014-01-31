@@ -1,8 +1,6 @@
-Welcome to the MatterControl wiki! MatterControl is going to be open source in mid January. At that time the source will be available in this repository.
-
 # What is MatterControl
 
-[MatterControl](http://www.mattercontrol.com) is an open source project to drive consumer desktop 3D printers.
+[MatterControl](http://www.mattercontrol.com) is an open source project to control and enhance desktop 3D printers.
 
 # Features:
 * [[Advanced Plating]]
