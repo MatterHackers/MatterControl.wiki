@@ -4,9 +4,6 @@ Welcome to the MatterControl wiki! MatterControl is going to be open source in m
 
 [MatterControl](http://www.mattercontrol.com) is an open source project to drive consumer desktop 3D printers.
 
-# Download:
-* [MatterControl Download](http://www.mattercontrol.com/#jumpMatterControlDownloads)
-
 # Features:
 * [[Advanced Plating]]
 * [Automatic Print Leveling](http://www.mattercontrol.com/articles/mattercontrol-guide-to-automatic-print-leveling)
@@ -19,3 +16,6 @@ Welcome to the MatterControl wiki! MatterControl is going to be open source in m
 * [[Usability Principles]]
 * [[Build Dependencies]]
 * [[Developing Plugins]]
+
+# Download:
+* [MatterControl Download](http://www.mattercontrol.com/#jumpMatterControlDownloads)
