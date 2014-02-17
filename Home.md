@@ -2,7 +2,7 @@
 
 [MatterControl](http://www.mattercontrol.com) is an open source project to control and enhance desktop 3D printers.
 
-We try to keep this wiki up to date, but the authoritative wiki is at [MatterControl.com](http://wiki.mattercontrol.com/).
+We try to keep this wiki up to date, but the [authoritative wiki](http://wiki.mattercontrol.com/) is at MatterControl.com.
 
 # Features:
 * [[Advanced Plating]]
