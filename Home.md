@@ -9,7 +9,7 @@ Anyone can help us make MatterControl even better by reporting bugs and compatib
 
 If feel like diving in a little deeper - checkout the source and start coding!  MatterControl is written in C# and, once you've retrieved its dependent libraries (see below), getting started should be as easy as loading up the solution file in Visual Studio or Xamarin Studio (on Mac).
 
-Dependencies:
+*Dependencies:*
 
 [Agg-sharp](https://github.com/MatterHackers/agg-sharp), an Open Source graphics and visualization library.
 
