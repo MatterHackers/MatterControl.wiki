@@ -5,7 +5,7 @@
 For more information check out the [authoritative wiki](http://wiki.mattercontrol.com/) at MatterControl.com.
 
 # Contributing:
-Anyone can help us make MatterControl even better by reporting bugs and compatibility issues.  Please remember to be descriptive and specific when adding an issue.
+Anyone can help make MatterControl even better by reporting bugs and compatibility issues.  Please remember to be descriptive and specific when adding an issue.
 
 If you feel like diving in a little deeper - checkout the source and start coding!  MatterControl is written in C# and, once you've retrieved its dependent libraries (see below), getting started should be as easy as loading up the solution file in Visual Studio or Xamarin Studio (on Mac).
 
