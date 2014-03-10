@@ -1,3 +1,0 @@
-It's like regular plating, but kicked up a notch. You now have the ability to add, remove, and arrange multiple parts on the print bed. MatterControl will also automatically detect when a file contains multiple parts and make them all editable. Each of the parts can be separately manipulated, scaled, rotated, mirrored and moved.
-
-![Advanced Plating](https://lh5.ggpht.com/UTQeZxi1FOxiejUr8rBM0FuFMv9QhHbabTOWFF7_DxYuYpkpFha6sAoblAGgk318eyL_DT0gSki2UR59M76f81M3Hg)
