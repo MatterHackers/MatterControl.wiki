@@ -18,4 +18,4 @@ Required features of the firmware:
 - G30 must functions correctly on the printer, this is how we collect the level information from the probe
 
 
-How it works:
+You may also want to set up a conductive nozzle to measure the offset: [[Setting up a conductive pad to help define probe offsets]]
