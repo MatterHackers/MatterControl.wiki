@@ -10,8 +10,8 @@ What you need to enable:
   - Conductive Probe Min Z
 
 Using a limit switch as the conductive sensor (x_min shown)
-- read filter = "x_min: open","conductive: open"
-- additional = "x_min: TRIGGERED","conductive: TRIGGERED"
+- read filter = "x_max: open","conductive: open"
+- additional = "x_max: TRIGGERED","conductive: TRIGGERED"
 
 Required features of the firmware:
 - You must have a probe enabled ([[Setting up a BLTouch probe]])
