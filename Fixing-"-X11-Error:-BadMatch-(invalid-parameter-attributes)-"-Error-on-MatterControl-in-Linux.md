@@ -6,21 +6,9 @@ This should fix the "X11 Error: BadMatch" error with some Linux users get with M
 * Open in appsettings.json in your favorite text editor. 
 * Change Color and Depth parameters to "24"
 
-appsettings.json should look like this to fix the X11 bad match:
-{
-  "Agg": {
-    "GraphicsMode": {
+should look like this to fix the X11 bad match:
+
       "Color": 24,
+
       "Depth": 24,
-      "FSAASamples": 8 
-    },
-    "ProviderTypes": {
-      "DialogProvider": "MatterHackers.Agg.Platform.GtkFileDialogProvider, PlatformGtk"
-    }
-  },
-  "MatterControl": {
-    "Slicer": {
-      "Debug": false
-    }
-  }
-}
+   
