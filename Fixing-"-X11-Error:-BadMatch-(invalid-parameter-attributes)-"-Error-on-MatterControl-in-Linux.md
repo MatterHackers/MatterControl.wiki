@@ -6,7 +6,7 @@ This should fix the "X11 Error: BadMatch" error that some Linux users get with M
 * Open in appsettings.json in your favorite text editor. 
 * Change Color and Depth parameters to "24"
 
-should look like this to fix the X11 bad match:
+Should look like this:
 
       "Color": 24,
 
