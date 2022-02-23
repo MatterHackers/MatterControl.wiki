@@ -1,5 +1,3 @@
-# Building MatterControl for Ubuntu 20.04  
-
 ## Installing Mono and its dependencies
 Instructions from [mono-project.com](https://www.mono-project.com/download/stable/)
 > open a terminal by pressing press Ctrl+Alt+T
