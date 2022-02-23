@@ -1,5 +1,5 @@
 ## Installing Mono and its dependencies
-Instructions from [mono-project.com](https://www.mono-project.com/download/stable/)
+Mono Install Instructions from [linuxcapable.com](https://www.linuxcapable.com/how-to-install-mono-framework-on-debian-11-bullseye/)
 > open a terminal by pressing press Ctrl+Alt+T
 * sudo apt update && sudo apt upgrade
 * sudo apt install dirmngr gnupg apt-transport-https ca-certificates -y
