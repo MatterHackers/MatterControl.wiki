@@ -1,4 +1,4 @@
-## Installing Mono and its dependencies
+## Install Mono
 Mono install instructions from [mono-project.com](https://www.mono-project.com/download/stable/)
 > open a terminal by pressing press Ctrl+Alt+T
 * sudo apt install gnupg ca-certificates -y
