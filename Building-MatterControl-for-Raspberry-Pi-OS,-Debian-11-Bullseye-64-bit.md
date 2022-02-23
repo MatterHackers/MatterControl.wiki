@@ -1,7 +1,7 @@
 ## Install Mono
 Mono Install Instructions from [linuxcapable.com](https://www.linuxcapable.com/how-to-install-mono-framework-on-debian-11-bullseye/)
 > open a terminal by pressing press Ctrl+Alt+T
-* sudo apt update && sudo apt upgrade
+* sudo apt update && sudo apt upgrade -y
 * sudo apt install dirmngr gnupg apt-transport-https ca-certificates -y
 * sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
 * sudo sh -c 'echo "deb https://download.mono-project.com/repo/debian stable-buster main" > /etc/apt/sources.list.d/mono-official-stable.list'
