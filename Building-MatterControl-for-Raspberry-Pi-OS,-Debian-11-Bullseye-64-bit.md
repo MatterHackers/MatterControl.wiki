@@ -1,4 +1,4 @@
-## Installing Mono and its dependencies
+## Install Mono
 Mono Install Instructions from [linuxcapable.com](https://www.linuxcapable.com/how-to-install-mono-framework-on-debian-11-bullseye/)
 > open a terminal by pressing press Ctrl+Alt+T
 * sudo apt update && sudo apt upgrade
