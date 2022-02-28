@@ -16,8 +16,10 @@ Mono install instructions from [mono-project.com](https://www.mono-project.com/d
 > or use /usr/local/bin or whatever directory you'd like
 * cd /opt
 
-## Clone Public Github repo, and Change Directory into folder
-* git clone --recurse-submodules https://github.com/MatterHackers/MatterControl.git
+## Clone Public Github repo, Chown MatterControl folder and Change Directory into folder 
+> Normally we won't have permission in /opt, so we have to "**sudo** git clone"
+* sudo git clone --recurse-submodules https://github.com/MatterHackers/MatterControl.git
+* sudo chown -R $USER:$USER /opt/MatterControl
 * cd MatterControl
 
 ### libSetSerial only needed for 250000 baud rate 
