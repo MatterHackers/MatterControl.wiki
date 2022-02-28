@@ -14,11 +14,13 @@ Mono Install Instructions from [linuxcapable.com](https://www.linuxcapable.com/h
 * sudo apt install git gcc  -y
 
 ### Change Directory to /opt 
-> or use /usr/local/bin or whatever directory you'd like
+> or use /usr/bin or whatever directory you like to install software you build yourself
 * cd /opt
 
-## Clone Public Github repo, and Change Directory into folder
-* git clone --recurse-submodules https://github.com/MatterHackers/MatterControl.git
+## Clone Public Github repo, Chown MatterControl folder and Change Directory into folder 
+> Normally you won't have permission in /opt, so we have to "sudo git close"
+* sudo git clone --recurse-submodules https://github.com/MatterHackers/MatterControl.git
+* sudo chown -R $USER:$USER /opt/MatterControl
 * cd MatterControl
 
 ### libSetSerial only needed for 250000 baud rate 
