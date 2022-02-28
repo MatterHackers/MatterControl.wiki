@@ -7,7 +7,7 @@ Mono Install Instructions from [linuxcapable.com](https://www.linuxcapable.com/h
 * sudo sh -c 'echo "deb https://download.mono-project.com/repo/debian stable-buster main" > /etc/apt/sources.list.d/mono-official-stable.list'
 * sudo apt update -y
 * sudo apt install mono-complete -y
-* sudo apt-cache policy mono-complete  ##checking that Mono installed correctly 
+* apt-cache policy mono-complete  ##checking that Mono installed correctly 
 
 ## Install _gcc_ and _git_ in case we don't have it 
 > gcc needed for libSetSerial build script
