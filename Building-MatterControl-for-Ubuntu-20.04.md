@@ -6,7 +6,7 @@ Mono install instructions from [mono-project.com](https://www.mono-project.com/d
 * echo "deb https://download.mono-project.com/repo/ubuntu stable-focal main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
 * sudo apt update -y
 * sudo apt install mono-complete -y
-* sudo apt-cache policy mono-complete -y ##checking that Mono installed correctly 
+* sudo apt-cache policy mono-complete  ##checking that Mono installed correctly 
 
 ## Install _gcc_ and _git_ in case we don't have it 
 > gcc needed for libSetSerial build script
