@@ -18,7 +18,7 @@ Mono Install Instructions from [linuxcapable.com](https://www.linuxcapable.com/h
 * cd /opt
 
 ## Clone Public Github repo, Chown MatterControl folder and Change Directory into folder 
-> Normally you won't have permission in /opt, so we have to "sudo git close"
+> Normally we won't have permission in /opt, so we have to "**sudo** git clone"
 * sudo git clone --recurse-submodules https://github.com/MatterHackers/MatterControl.git
 * sudo chown -R $USER:$USER /opt/MatterControl
 * cd MatterControl
