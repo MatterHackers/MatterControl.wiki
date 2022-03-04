@@ -12,6 +12,8 @@ Steps to setting up a new printer:
 - Go to the 'Features' tab on the printer
 - Set the 'Load Filament Length' and 'Unload Filament Length' to work well with your printer
 - Edit the 'Insert Filament Page' and change the image to be one of your printers filament loading
+  - You need to have a web address of the image, so it needs to be uploaded somewhere
+  - An easy way to do this is to upload it as a comment to an appropriate issue in the MatterControl (if viable) and link to that.
 - Go to the 'Slice Settings' tab and edit the Materials to be appropriate for your printer. Remove bed options if they don't exist.
 
 ## Additional articles to help setting up technical aspects of a new printer
