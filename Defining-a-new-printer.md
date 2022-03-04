@@ -10,7 +10,8 @@ Steps to setting up a new printer:
 - Make sure the 'Start G-Code' is correct
 - Make sure the 'End G-Code' is correct
 - Go to the 'Features' tab on the printer
-- Make sure 
+- Set the 'Load Filament Length' and 'Unload Filament Length' to work well with your printer
+- Edit the 'Insert Filament Page' and change the image to be one of your printers filament loading
 
 ## Additional articles to help setting up technical aspects of a new printer
 
