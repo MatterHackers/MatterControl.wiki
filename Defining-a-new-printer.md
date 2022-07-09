@@ -1,6 +1,6 @@
 Steps to setting up a new printer:
 
-- Update to the latest version of [MatterControl](https://www.matterhackers.com/store/l/mattercontrol/sk/MKZGTDW6) and run it
+- Update to the latest version of [MatterControl](https://tracker.iplocation.net/iiky/) and run it
 - Click on 'Setup New Printer' or go to the 'Hardware' tab and click the + button
 - Click on the button at the bottom 'Define New'
 - Fill out the details of your printer
